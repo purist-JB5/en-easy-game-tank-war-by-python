@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+tank_scores.json
+tank_error.log
+tests/_out/
+*.tmp
